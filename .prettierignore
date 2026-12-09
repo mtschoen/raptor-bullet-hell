@@ -4,5 +4,3 @@ coverage
 .agent-lock
 .claude
 package-lock.json
-.github/
-docs/web-game-pipeline.md
