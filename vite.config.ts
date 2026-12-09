@@ -15,6 +15,8 @@ export default defineConfig({
       provider: 'v8',
       include: ['src/**/*.ts'],
       reporter: ['text', 'json-summary', 'html'],
+      // Floor, not a target: raise these as coverage grows.
+      thresholds: { lines: 7, statements: 7, functions: 8, branches: 7 },
     },
   },
 });

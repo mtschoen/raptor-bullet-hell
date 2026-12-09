@@ -50,6 +50,8 @@ before GitHub Actions deploys to GitHub Pages. `npm run build:pages` sets the
 `/raptor-bullet-hell/` asset prefix; `npm run preview -- --base=/raptor-bullet-hell/`
 previews that build locally. Keep Pages set to **GitHub Actions**.
 
+Coverage thresholds in `vite.config.ts` are a floor that `npm run coverage` enforces in CI; raise them as coverage grows.
+
 `npm run build` emits a fully static payload in `dist/`. Copy that folder to
 any static host (GitHub Pages, Netlify, nginx, itch.io) with no server code
 required.
